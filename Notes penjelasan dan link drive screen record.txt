@@ -1,0 +1,19 @@
+Notes penjelasan screen record
+
+LINK: https://drive.google.com/drive/folders/1pgKBh-L0inJla5LtjBsdwUxWwYWOg5U3?usp=sharing
+
+1. Registrasi Akun. Setelah meregistrasi, akun akan terdaftar ke data base dan kemudian pelanggan akan di arahkan ke halaman login
+
+2. Login dengan akun email dan password yang sbeelum nya telah di daftarkan
+ 
+3. Setelah masuk ke homepage, user dapat melihat entertain yang di sediakan tim commuter, tempat memesan tiket online dan melihat peta rute krl
+
+4. Pelanggan dipersilahkan untuk mengisi stasiun asal dan stasiun tujuan kemudian mengklik tombol pesan tiket, setelah itu user akan di arahkan ke page yang menampilkan detail Harga dan pesanan
+
+5. Setelah itu pelanggan akan melakukan verifikasi data dan apabila sudah valid pelanggan dipersilahkan untuk meng klik tombol bayar sekarang, kemudia pelanggan akan di arahkan ke halaman yang menampilkan QRIS bayar (Metode pembayaran yang disediakan hanya QRIS untuk memudahkan transaksi)
+
+6. Setelah user membayar, user dipersilahkan untuk mengklik tombol cek status ddan kemudian user akan mendapatkan temporary once use QR kode untuk tap in dan tap out sesuai dengan stasiun asal dan tujuan yang telah di pilih
+
+7. Pelanggan juga dapat melihat menu Riwayat pemesanan dan profil pada bagian titik tiga di homepage. Riwayat pemesanan berisi history pemesanan pelanggan dan dapat membuka Kembali QR-code yang sebelum nya telah dibeli oleh pelanggan, namun QR code tersebut hanya bersifat sekali pakai dan tidak dapat digunakan dua kali.
+
+
