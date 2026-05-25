@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Toolbar merah -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#FC0C0C"
+        android:title="KRL Commuterline Indonesia"
+        android:titleTextColor="#FFFFFF"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginBottom="24dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="300dp"
+                        android:layout_height="180dp"
+                        android:src="@drawable/foto_krl"
+                        android:scaleType="centerCrop"
+                        android:layout_marginEnd="8dp"/>
+
+                    <ImageView
+                        android:layout_width="300dp"
+                        android:layout_height="180dp"
+                        android:src="@drawable/foto_krl2"
+                        android:scaleType="centerCrop"
+                        android:layout_marginEnd="8dp"/>
+
+                    <ImageView
+                        android:layout_width="300dp"
+                        android:layout_height="180dp"
+                        android:src="@drawable/foto_krl3"
+                        android:scaleType="centerCrop"/>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Label Animasi jika video belum ada -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pesan Tiket KRL"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#121AFF"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dari Stasiun Mana?"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:layout_marginBottom="4dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerAsal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_spinner"
+                android:padding="8dp"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sampai Stasiun Mana?"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:layout_marginBottom="4dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerTujuan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_spinner"
+                android:padding="8dp"
+                android:layout_marginBottom="24dp"/>
+
+            <Button
+                android:id="@+id/btnPesan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PESAN TIKET"
+                android:backgroundTint="#FC0C0C"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:padding="14dp"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Peta Rute KRL (gambar statis) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Peta Rute KRL Jabodetabek"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="8dp"/>
+
+            <ImageView
+                android:id="@+id/imgPetaKrl"
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:src="@drawable/peta_krl"
+                android:scaleType="fitCenter"
+                android:contentDescription="Peta Rute KRL"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

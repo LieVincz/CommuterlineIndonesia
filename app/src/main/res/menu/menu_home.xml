@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- File: res/menu/menu_home.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_riwayat"
+        android:title="Riwayat"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_profil"
+        android:title="Profil"
+        app:showAsAction="never"/>
+
+</menu>
